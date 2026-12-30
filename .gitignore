@@ -1,0 +1,12 @@
+# OS / editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.log
+
+# Local secrets / wallet credentials — never commit
+*.p12
+*.pem
+*.key
+service-account*.json
+wallet-secrets/
